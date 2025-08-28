@@ -1,13 +1,19 @@
 import pyautogui
 import time
 
-posX = 299
-posY = 444
-color = (75, 219, 106)
+class Program:
+    def __init__(self):
+        self.posX = 299
+        self.posY = 444
+        self.color = (75, 219, 106)
 
-while True:
-    if pyautogui.pixel(posX, posY) == color:
-        pyautogui.click()
-        time.sleep(1)
-    else:
-        print("Not Green")
+    def main(self):
+        while True:
+            if pyautogui.pixel(self.posX, self.posY) == self.color:
+                pyautogui.click()
+                time.sleep(1)
+            else:
+                print("Not Green")
+
+if __name__ == '__main__':
+    Program().main()
