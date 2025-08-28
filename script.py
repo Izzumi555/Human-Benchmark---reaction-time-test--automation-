@@ -14,7 +14,6 @@ class Program:
                 time.sleep(1)
             else:
                 print("Not Green")
-                time.sleep(1)
 
 if __name__ == '__main__':
     Program().main()
